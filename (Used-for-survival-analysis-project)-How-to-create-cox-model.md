@@ -8,4 +8,6 @@
 
 **(What is survival analysis)**
 
+> http://www.sthda.com/english/wiki/survival-analysis-basics
+
 > https://towardsdatascience.com/survival-analysis-part-a-70213df21c2e
