@@ -5,3 +5,7 @@
 **(How to create kaplan-meier plot with omnibus test p-value.)**
 
 > https://rpkgs.datanovia.com/survminer/index.html
+
+**(What is survival analysis)**
+
+> https://towardsdatascience.com/survival-analysis-part-a-70213df21c2e
